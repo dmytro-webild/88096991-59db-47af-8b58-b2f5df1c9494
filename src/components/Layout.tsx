@@ -1,33 +1,35 @@
 import { Outlet } from "react-router-dom";
 import NavbarBoxLinks from "@/components/navbars/NavbarBoxLinks";
 import FooterLimeWordmark from "@/components/sections/footer/FooterLimeWordmark";
+import TransitionMovementsLogo from "@/components/kit/TransitionMovementsLogo";
 
 export default function Layout() {
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="solid" data-card="default" data-pattern="grid">
       <header data-webild-section="Header">
         <NavbarBoxLinks
-          brand="Transition Movements"
+          brand="Transition Movements SL"
+          logoNode={<TransitionMovementsLogo variant="lockup" tone="deep" />}
           navItems={[
             {
-              name: "About Us",
-              href: "#about"
+              name: "Who We Are",
+              href: "#who-are-we"
             },
             {
-              name: "Capabilities",
-              href: "#gallery"
+              name: "What We Do",
+              href: "#what-we-do"
             },
             {
-              name: "Results",
-              href: "#metrics"
+              name: "Philosophy",
+              href: "#philosophy"
             },
             {
-              name: "FAQ",
-              href: "#faq"
+              name: "Services",
+              href: "#finance"
             }
           ]}
           primaryButton={{
-            text: "Send Inquiry",
+            text: "Contact Us",
             href: "#contact"
           }}
           introDelay={1.7}
@@ -38,7 +40,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
-          description="Ready to build your next innovative project with us? Partner with Transition Movements SL for AI-driven construction management and smarter infrastructure solutions."
+          description="A complete delivery company investing, funding and crafting prime real estate development projects with a European focus."
           primaryButton={{
             text: "Send Inquiry",
             href: "#contact"
@@ -52,24 +54,20 @@ export default function Layout() {
                   href: "#hero"
                 },
                 {
-                  text: "About Us",
-                  href: "#about"
+                  text: "Who We Are",
+                  href: "#who-are-we"
                 },
                 {
-                  text: "Gallery",
-                  href: "#gallery"
+                  text: "What We Do",
+                  href: "#what-we-do"
                 },
                 {
-                  text: "Metrics",
-                  href: "#metrics"
+                  text: "Our Philosophy",
+                  href: "#philosophy"
                 },
                 {
-                  text: "Testimonials",
-                  href: "#testimonial"
-                },
-                {
-                  text: "FAQ",
-                  href: "#faq"
+                  text: "Overview",
+                  href: "#overview"
                 },
                 {
                   text: "Contact",
@@ -78,24 +76,29 @@ export default function Layout() {
               ]
             },
             {
-              title: "Connect",
+              title: "Services",
               links: [
                 {
-                  text: "LinkedIn",
-                  href: "#"
+                  text: "Finance & Investment",
+                  href: "#finance"
                 },
                 {
-                  text: "X",
-                  href: "#"
+                  text: "Acquisition",
+                  href: "#acquisition"
                 },
                 {
-                  text: "GitHub",
-                  href: "#"
+                  text: "Development & Execution",
+                  href: "#development"
+                },
+                {
+                  text: "Management",
+                  href: "#management"
                 }
               ]
             }
           ]}
-          wordmark="Transition Movements SL"
+          wordmark="Transition Movements"
+          logoNode={<TransitionMovementsLogo variant="mark" tone="deep" className="size-[clamp(3rem,6vw,5rem)] border-accent/40 p-[0.45rem]" />}
           city="Madrid"
           timeZone="Europe/Madrid"
           copyright="© 2026 Transition Movements SL. All rights reserved."

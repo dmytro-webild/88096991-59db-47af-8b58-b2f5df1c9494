@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { AnimatePresence, animate, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
@@ -11,6 +11,7 @@ type Button = { text: string; href: string };
 type NavbarBoxLinksProps = {
   brand?: string;
   logoSrc?: string;
+  logoNode?: ReactNode;
   navItems?: NavItem[];
   primaryButton?: Button;
   menuText?: string;
@@ -30,6 +31,7 @@ const DEFAULT_ITEMS: NavItem[] = [
 const NavbarBoxLinks = ({
   brand = "©Solvar",
   logoSrc,
+  logoNode,
   navItems = DEFAULT_ITEMS,
   primaryButton = { text: "Contact us", href: "#contact" },
   menuText = "Menu",
@@ -52,7 +54,9 @@ const NavbarBoxLinks = ({
     animate(shift, hide ? -140 : 0, { duration: reduce ? 0 : 0.6, ease: EASE_OUT });
   });
 
-  const logo = logoSrc ? (
+  const logo = logoNode ? (
+    logoNode
+  ) : logoSrc ? (
     <img src={logoSrc} alt={brand} loading="eager" decoding="async" className="h-[1.5rem] w-auto max-w-[8rem] object-contain" />
   ) : (
     <p className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:var(--text-body-lg)] leading-none tracking-[-0.05em]">{brand}</p>
