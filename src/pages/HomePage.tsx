@@ -34,8 +34,8 @@ export default function HomePage() {
             text: "Send Inquiry",
             href: "#contact",
           }}
-          imageSrc="photo://monochrome abstract curved modern concrete architecture facade"
-          imageAlt="Sculptural curved modern architectural facade in monochrome"
+          imageSrc="https://img.b2bpic.net/free-photo/monochromatic-urban-minimal-landscape_23-2151011496.jpg"
+          imageAlt="Monochromatic urban minimal landscape"
           introDelay={1.7}
         />
       </div>
@@ -47,8 +47,8 @@ export default function HomePage() {
           paragraphs={[
             "Transition Movements SL is a portal of professional companies; private equity & business advisory, law, architecture & development and real estate. Transition Movements provides turnkey solutions for prime real estate developments with a European focus.",
           ]}
-          imageSrc="photo://minimalist white ribbed architectural ceiling skylight daylight"
-          imageAlt="Minimalist ribbed white architectural ceiling lit by a central skylight"
+          imageSrc="https://img.b2bpic.net/free-photo/minimal-architect-background-blue-skye_53876-123078.jpg"
+          imageAlt="Minimal architect background and blue skye"
         />
       </div>
 
@@ -57,8 +57,8 @@ export default function HomePage() {
           label="Sectors"
           title="What We Do?"
           sectors={SECTORS}
-          imageSrc="photo://twilight coastal marina harbor mediterranean buildings mountains"
-          imageAlt="Coastal marina harbor at twilight framed by waterfront buildings and hills"
+          imageSrc="https://img.b2bpic.net/free-photo/sunset-bay_23-2147670170.jpg"
+          imageAlt="Sunset at bay"
         />
       </div>
 
@@ -69,8 +69,8 @@ export default function HomePage() {
           paragraphs={[
             "Our philosophy rests on providing nimble, responsive and bespoke delivery services to suit the unique demands of our clients and our own projects.",
           ]}
-          imageSrc="photo://modern glass high rise city skyline clouds daylight"
-          imageAlt="Modern glass high-rise skyline rising beneath dramatic clouds"
+          imageSrc="https://img.b2bpic.net/free-photo/detail-shot-modern-business-buildings_1359-111.jpg"
+          imageAlt="detail shot of modern business buildings"
         />
       </div>
 
@@ -81,8 +81,8 @@ export default function HomePage() {
           paragraphs={[
             "Transition Movements maintains close working relationships with an international network of investors including UHNW individuals, private equity funds, specialist real estate funds, hedge funds and banks.",
           ]}
-          imageSrc="photo://minimalist concrete wall living room neutral sofa interior architecture"
-          imageAlt="Minimalist neutral architectural living room with textured concrete wall and soft seating"
+          imageSrc="https://img.b2bpic.net/free-photo/empty-modern-room-with-furniture_23-2149178889.jpg"
+          imageAlt="Empty modern room with furniture"
         />
       </div>
 
@@ -93,8 +93,8 @@ export default function HomePage() {
           paragraphs={[
             "Our focus is distressed and special situations whereby Transition Movements can apply its broad service capacity to increase profitability through strong asset and development management services.",
           ]}
-          imageSrc="photo://bright minimalist modern white office desk floor to ceiling windows"
-          imageAlt="Bright minimalist modern office interior with glass walls and clean white desk"
+          imageSrc="https://img.b2bpic.net/free-photo/creative-flat-lay-photo-workspace-desk_7861-945.jpg"
+          imageAlt="Creative flat lay photo of workspace desk"
         />
       </div>
 
@@ -105,8 +105,8 @@ export default function HomePage() {
           paragraphs={[
             "Transition Movements is formed of multiple professional service companies and supported by a network of specialist partners that service projects across an extended network of regional markets. We deliver bespoke on-the-ground delivery teams to respond to the demands of a given project, and allocate 3rd party professional oversight to ensure projects are executed to international standards.",
           ]}
-          imageSrc="photo://looking up glass skyscrapers golden reflection blue sky architecture"
-          imageAlt="Upward view of modern glass skyscrapers reflecting warm daylight against a clear sky"
+          imageSrc="https://img.b2bpic.net/free-photo/building_1127-3359.jpg"
+          imageAlt="building"
         />
       </div>
 
@@ -143,8 +143,8 @@ export default function HomePage() {
               imageAlt: "Engineering concept with architectural plans",
             },
             {
-              imageSrc: "photo://modern architectural glass building facade minimalist daylight",
-              imageAlt: "Contemporary glass architectural building facade in natural daylight",
+              imageSrc: "https://img.b2bpic.net/free-photo/tall-glass-business-building-urban-city_181624-3791.jpg",
+              imageAlt: "Tall glass business building in an urban city",
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/ceo-management-team-gathering-boardroom-project-briefing_482257-122918.jpg",
