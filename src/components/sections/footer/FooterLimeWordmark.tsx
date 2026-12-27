@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -17,6 +17,7 @@ type FooterLimeWordmarkProps = {
   columns?: FooterColumn[];
   wordmark?: string;
   logoSrc?: string;
+  logoNode?: ReactNode;
   city?: string;
   timeZone?: string;
   copyright?: string;
@@ -43,6 +44,7 @@ const FooterLimeWordmark = ({
   columns = defaultColumns,
   wordmark = "©Studio",
   logoSrc,
+  logoNode,
   city = "Amsterdam",
   timeZone = "Europe/Amsterdam",
   copyright = "©2026 All rights reserved",
@@ -105,22 +107,25 @@ const FooterLimeWordmark = ({
             ))}
           </div>
         </div>
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div className="flex flex-col flex-wrap gap-6 lg:flex-row lg:items-end lg:justify-between">
           {logoSrc ? (
             <motion.img {...rise(0)} src={logoSrc} alt={wordmark} loading="lazy" decoding="async" className="block h-auto w-full max-h-[clamp(4rem,14vw,12rem)] object-contain object-left lg:w-auto" />
           ) : (
-            <MaskedLineReveal
-              tag="p"
-              lines={[wordmark]}
-              duration={kit.slow}
-              className="w-auto whitespace-nowrap text-[length:clamp(4rem,11vw,10rem)] leading-[0.95] tracking-[-0.05em] [font-family:var(--font-heading)]"
-            />
+            <div className="flex min-w-0 items-center gap-[1rem]">
+              {logoNode && <motion.div {...rise(0)} className="shrink-0">{logoNode}</motion.div>}
+              <MaskedLineReveal
+                tag="p"
+                lines={[wordmark]}
+                duration={kit.slow}
+                className="w-auto text-balance text-[length:clamp(1.75rem,3.4vw,3.5rem)] leading-[0.98] tracking-[-0.04em] [font-family:var(--font-heading)]"
+              />
+            </div>
           )}
-          <motion.div {...rise(0.2)} className="flex flex-col gap-3 pb-[clamp(0.25rem,1.2vw,1rem)] font-mono text-[length:var(--text-label)] uppercase leading-[1.2] lg:flex-row lg:gap-4">
+          <motion.div {...rise(0.2)} className="flex shrink-0 flex-col gap-3 pb-[clamp(0.25rem,1.2vw,1rem)] font-mono text-[length:var(--text-label)] uppercase leading-[1.2] lg:flex-row lg:gap-4">
             <p className="whitespace-nowrap tabular-nums">
               {city}: {time}
             </p>
-            <p className="whitespace-nowrap">{copyright}</p>
+            <p className="lg:whitespace-nowrap">{copyright}</p>
           </motion.div>
         </div>
       </footer>
