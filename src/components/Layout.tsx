@@ -9,7 +9,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarBoxLinks
           brand="Transition Movements"
-          logoNode={<TransitionMovementsLogo variant="lockup" tone="deep" />}
+          logoNode={<TransitionMovementsLogo variant="lockup" tone="light" />}
           navItems={[
             {
               name: "Who We Are",

@@ -49,7 +49,7 @@ const HeroBrandShowcase = ({
   const badgeY = useTransform(scrollYProgress, [0, 1], ["0rem", live ? "2.5rem" : "0rem"]);
 
   return (
-    <section aria-label={ariaLabel} data-scene className={`relative bg-deep text-white ${className}`}>
+    <section aria-label={ariaLabel} data-scene className={`relative bg-background text-foreground ${className}`}>
       {/* Full-bleed architectural hero band with centered framed TM logo badge */}
       <div ref={ref} className="relative flex min-h-[76svh] items-center justify-center overflow-hidden bg-deep pt-[4.5rem] lg:min-h-[82svh]">
         <motion.div
@@ -102,17 +102,16 @@ const HeroBrandShowcase = ({
         </motion.div>
       </div>
 
-      {/* Dark welcome strip mirroring reference structure */}
+      {/* Welcome strip */}
       <div
-        data-tone="deep"
-        className="relative border-t border-white/10 bg-deep py-[clamp(2.75rem,5vw,4.5rem)] text-white"
+        className="relative border-t border-border bg-background py-[clamp(2.75rem,5vw,4.5rem)] text-foreground"
       >
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-y-0 left-1/2 grid w-full -translate-x-1/2 grid-cols-4 lg:w-[var(--container)]"
         >
           {[0, 1, 2, 3].map((column) => (
-            <div key={column} className="border-l border-white/10 last:border-r" />
+            <div key={column} className="border-l border-border last:border-r" />
           ))}
         </div>
 
@@ -124,7 +123,7 @@ const HeroBrandShowcase = ({
             delay={introDelay + 0.15}
             stagger={0.08}
             duration={0.95}
-            className="max-w-[26em] text-balance text-center font-[family-name:var(--font-heading)] text-[length:clamp(1.5rem,1.05rem+1.8vw,2.75rem)] uppercase leading-[1.15] tracking-[0.04em] text-white [font-weight:var(--heading-weight)]"
+            className="max-w-[26em] text-balance text-center font-[family-name:var(--font-heading)] text-[length:clamp(1.5rem,1.05rem+1.8vw,2.75rem)] uppercase leading-[1.15] tracking-[0.04em] text-foreground [font-weight:var(--heading-weight)]"
           />
 
           <motion.ul
@@ -132,12 +131,12 @@ const HeroBrandShowcase = ({
             animate={{ opacity: 1, y: "0rem" }}
             transition={{ duration: 0.9, ease: EASE_OUT, delay: introDelay + 0.35 }}
             aria-label="Core disciplines"
-            className="flex flex-wrap items-center justify-center gap-x-[0.75rem] gap-y-[0.5rem] font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[0.16em] text-accent"
+            className="flex flex-wrap items-center justify-center gap-x-[0.75rem] gap-y-[0.5rem] font-[family-name:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[0.16em] text-muted-foreground"
           >
             {pillars.map((pillar, i) => (
               <li key={pillar} className="flex items-center gap-[0.75rem]">
                 {i > 0 && (
-                  <span aria-hidden="true" className="text-white/40">
+                  <span aria-hidden="true" className="text-muted-foreground/50">
                     •
                   </span>
                 )}
@@ -153,7 +152,7 @@ const HeroBrandShowcase = ({
               transition={{ duration: 0.9, ease: EASE_OUT, delay: introDelay + 0.45 }}
               className="mt-[0.5rem]"
             >
-              <HydraArrowPill text={primaryButton.text} href={primaryButton.href} tone="lime" />
+              <HydraArrowPill text={primaryButton.text} href={primaryButton.href} tone="deep" />
             </motion.div>
           )}
         </div>
