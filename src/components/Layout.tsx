@@ -8,7 +8,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="solid" data-card="default" data-pattern="grid">
       <header data-webild-section="Header">
         <NavbarBoxLinks
-          brand="Transition Movements SL"
+          brand="Transition Movements"
           logoNode={<TransitionMovementsLogo variant="lockup" tone="deep" />}
           navItems={[
             {
@@ -101,7 +101,7 @@ export default function Layout() {
           logoNode={<TransitionMovementsLogo variant="mark" tone="deep" className="size-[clamp(3rem,6vw,5rem)] border-accent/40 p-[0.45rem]" />}
           city="Madrid"
           timeZone="Europe/Madrid"
-          copyright="© 2026 Transition Movements SL. All rights reserved."
+          copyright="© 2026 Transition Movements. All rights reserved."
         />
       </footer>
     </div>
