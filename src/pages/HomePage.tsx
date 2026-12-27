@@ -13,7 +13,7 @@ const SECTORS = [
   "Retail",
   "Mixed Use and Re-Use",
   "Leisure",
-  "Co-Living / Co-Working",
+  "Co-Living/Co-Working",
   "Student Housing",
   "Distressed Assets",
   "Income Property",
@@ -45,7 +45,7 @@ export default function HomePage() {
           label="About"
           title="Who Are We?"
           paragraphs={[
-            "Transition Movements SL is a portal of professional companies; private equity & business advisory, law, architecture & development and real estate. Transition Movements provides turnkey solutions for prime real estate developments with a European focus.",
+            "Transition Movements is a portal of professional companies; private equity & business advisory, law, architecture & development and real estate. Transition Movements provides turnkey solutions for prime real estate developments with a European focus.",
           ]}
           imageSrc="https://img.b2bpic.net/free-photo/minimal-architect-background-blue-skye_53876-123078.jpg"
           imageAlt="Minimal architect background and blue skye"
@@ -79,7 +79,7 @@ export default function HomePage() {
           label="Capital"
           title="Finance and Investment"
           paragraphs={[
-            "Transition Movements maintains close working relationships with an international network of investors including UHNW individuals, private equity funds, specialist real estate funds, hedge funds and banks.",
+            "Transition Movements maintains close working relationships with an international network of investors including UHNW individuals, Private Equity funds, specialist real estate funds, Hedge Funds and banks.",
           ]}
           imageSrc="https://img.b2bpic.net/free-photo/empty-modern-room-with-furniture_23-2149178889.jpg"
           imageAlt="Empty modern room with furniture"
@@ -103,7 +103,7 @@ export default function HomePage() {
           label="Delivery"
           title="Development and Execution"
           paragraphs={[
-            "Transition Movements is formed of multiple professional service companies and supported by a network of specialist partners that service projects across an extended network of regional markets. We deliver bespoke on-the-ground delivery teams to respond to the demands of a given project, and allocate 3rd party professional oversight to ensure projects are executed to international standards.",
+            "Transition Movements is formed of multiple professional service companies and supported by a network of specialist partners that service projects with an extended network of regional markets. We deliver bespoke on the ground delivery teams to respond to the demands of a given project, and allocate 3rd party professional oversight to ensure projects are executed to international standards.",
           ]}
           imageSrc="https://img.b2bpic.net/free-photo/building_1127-3359.jpg"
           imageAlt="building"
@@ -115,7 +115,7 @@ export default function HomePage() {
           label="Oversight"
           title="Management"
           paragraphs={[
-            "Transition Movements brings decades of specialist asset and development management experience within top-tier international firms, and has forged relationships with world-class specialist partner organisations. We take a hands-on entrepreneurial approach to realising projects for clients, working as an extension of the business.",
+            "Transition Movements has decades of specialist asset and development management experience within top tier international firms, and has forged relationships with world class specialist partner organisations. We take a hands-on entrepreneurial approach to realising projects for clients, working as an extension of the business.",
           ]}
         />
       </div>
