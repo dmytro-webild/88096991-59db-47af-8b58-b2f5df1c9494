@@ -45,7 +45,7 @@ const SummaryStatementBand = ({
 
       <div className="relative z-[1] mx-auto flex w-[var(--container)] flex-col items-start gap-[clamp(2rem,4vw,3.5rem)]">
         <div className="flex items-center gap-[1rem]">
-          <TransitionMovementsLogo variant="mark" tone="deep" className="size-[3rem] border-accent/50" />
+          <TransitionMovementsLogo variant="mark" tone="deep" className="size-[3rem]" />
           <MaskedLineReveal
             tag="h2"
             text={title}
