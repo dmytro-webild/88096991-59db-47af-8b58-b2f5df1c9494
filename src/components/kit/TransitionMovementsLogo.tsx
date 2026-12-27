@@ -71,7 +71,7 @@ const TransitionMovementsLogo = ({
         <span aria-hidden="true" className="absolute -bottom-[1px] -right-[1px] h-[0.75rem] w-[0.75rem] border-b-2 border-r-2 border-accent" />
 
         <div className="relative z-[1] flex h-[6.25rem] w-[9rem] items-center justify-center sm:h-[6.75rem] sm:w-[9.75rem]">
-          <TMGeometry stroke="var(--accent)" fill="#f5f4f0" />
+          <TMGeometry stroke="var(--accent)" fill="#f2f2f2" />
         </div>
 
         <div className="relative z-[1] mt-[1rem] flex flex-col items-center gap-[0.25rem] text-center">
@@ -94,7 +94,7 @@ const TransitionMovementsLogo = ({
         : "bg-deep text-accent border-accent/30";
 
   const iconFill =
-    tone === "accent" ? "var(--accent-foreground)" : tone === "light" ? "var(--foreground)" : "#f5f4f0";
+    tone === "accent" ? "var(--accent-foreground)" : tone === "light" ? "var(--foreground)" : "#f2f2f2";
   const iconStroke =
     tone === "accent" ? "var(--accent-foreground)" : tone === "light" ? "var(--foreground)" : "var(--accent)";
 
