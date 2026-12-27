@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" fill="#222222"/>
-  <rect x="4" y="4" width="56" height="56" stroke="#f2f2f2" stroke-opacity="0.28" stroke-width="1"/>
-  <path d="M4 12V4H12M52 4H60V12M60 52V60H52M12 60H4V52" stroke="#ffd166" stroke-width="2"/>
+  <rect x="4" y="4" width="56" height="56" stroke="#e89a56" stroke-opacity="0.3" stroke-width="1"/>
+  <path d="M4 12V4H12M52 4H60V12M60 52V60H52M12 60H4V52" stroke="#e08242" stroke-width="2"/>
   <g transform="translate(8, 15) scale(0.4)">
-    <path d="M10 11H48L44 19H33V65H24V19H10V11Z" fill="#f2f2f2"/>
-    <path d="M56 65V11H65L83 43L101 11H110V65H101V29L86.5 55H79.5L65 29V65H56Z" fill="#f2f2f2"/>
-    <line x1="10" y1="71" x2="110" y2="71" stroke="#ffd166" stroke-width="3"/>
-    <path d="M103 67.5L110 71L103 74.5" stroke="#ffd166" stroke-width="3"/>
+    <path d="M10 11H48L44 19H33V65H24V19H10V11Z" fill="#e89a56"/>
+    <path d="M56 65V11H65L83 43L101 11H110V65H101V29L86.5 55H79.5L65 29V65H56Z" fill="#e89a56"/>
+    <line x1="10" y1="71" x2="110" y2="71" stroke="#d97736" stroke-width="3"/>
+    <path d="M103 67.5L110 71L103 74.5" stroke="#d97736" stroke-width="3"/>
   </g>
 </svg>

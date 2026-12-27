@@ -98,7 +98,7 @@ export default function Layout() {
             }
           ]}
           wordmark="Transition Movements"
-          logoNode={<TransitionMovementsLogo variant="mark" tone="deep" className="size-[clamp(3rem,6vw,5rem)] border-accent/40 p-[0.45rem]" />}
+          logoNode={<TransitionMovementsLogo variant="mark" tone="deep" className="size-[clamp(3rem,6vw,5rem)] p-[0.45rem]" />}
           city="Madrid"
           timeZone="Europe/Madrid"
           copyright="© 2026 Transition Movements. All rights reserved."
